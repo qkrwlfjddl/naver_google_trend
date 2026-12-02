@@ -4,6 +4,8 @@
 API 키만 넣으면 바로 실행된다.
 
 
+![Learning Pattern](docs/main.png)
+
 ## 화면
 
 | 메뉴 | 하는 일 |
