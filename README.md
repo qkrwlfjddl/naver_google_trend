@@ -81,3 +81,7 @@ v1/
 ├─ .streamlit/secrets.toml.example   키 파일 틀
 └─ Dockerfile · deploy.ps1     배포
 ```
+
+## 라이선스
+
+[MIT](LICENSE). 자유롭게 쓰고 고치고 배포해도 된다. 저작권 표시만 남겨 둔다.
