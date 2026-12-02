@@ -19,14 +19,6 @@ flowchart LR
 | 🟢 네이버 검색 트렌드 | 연도별 빠른 조회 · 검색어 비교 (최대 5개) |
 | 🔵 구글 검색 트렌드 | 연도별 빠른 조회 · 검색어 비교 (최대 5개) |
 
----
-
-## 실행하기
-
-```mermaid
-flowchart LR
-    A["1단계<br>API 키 발급"] --> B["2단계<br>키 파일 만들기"] --> C["3단계<br>실행"]
-```
 
 ### 1단계. API 키 발급
 
@@ -74,24 +66,6 @@ streamlit run app.py
 v2 는 화면은 그대로 두고 구글 값을 받는 부분만 바꾼다 (`lib/google_trend.py` 의 `OfficialFetcher`).
 
 ---
-
-## 알아 둘 점
-
-- 값은 검색 횟수가 아니라 **"같이 조회한 검색어 중 가장 높은 때 = 100"** 인 상대값이다.
-- 그래서 네이버 50 과 구글 50 은 같은 양이 아니다. 비교하려는 검색어는 한 번에 같이 조회한다.
-- 구글은 기간이 길면 일별 대신 주별 · 월별로 나온다. 네이버는 2016년 1월부터 조회된다.
-- 같은 조건은 6시간 동안 다시 부르지 않는다 (SerpApi 조회 수 아끼기).
-
-## (선택) Cloud Run 배포
-
-[gcloud CLI](https://cloud.google.com/sdk/docs/install) 로 로그인한 뒤 `v1` 폴더에서:
-
-```powershell
-.\deploy.ps1 -Project <내 GCP 프로젝트 ID> -WhatIf   # 실행될 명령만 보기
-.\deploy.ps1 -Project <내 GCP 프로젝트 ID>           # 빌드 + 배포 (기본은 비공개)
-```
-
-키는 `secrets.toml` 에서 읽어 Cloud Run 환경변수로 넣는다. 소스와 이미지에는 들어가지 않는다.
 
 ## 폴더
 
