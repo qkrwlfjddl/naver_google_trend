@@ -1,0 +1,5 @@
+# 키 파일은 어느 버전 폴더에 있어도 올리지 않는다
+**/.streamlit/secrets.toml
+__pycache__/
+*.pyc
+.venv/
