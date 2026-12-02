@@ -3,13 +3,8 @@
 네이버 트렌드 · 구글 트렌드를 **한 화면에서 같이 조회**하는 웹사이트 (Streamlit).
 API 키만 넣으면 바로 실행된다.
 
-```mermaid
-flowchart LR
-    U(["👤 사용자"]) --> APP["📈 검색 트렌드 사이트"]
-    APP --> NV["🟢 네이버 데이터랩"]
-    APP --> GG["🔵 구글 트렌드"]
-    APP --> OUT["📊 그래프 · 표 · CSV"]
-```
+![Uploading image.png…]()
+
 
 ## 화면
 
